@@ -1,0 +1,6 @@
+models/
+out/
+segment/
+villa/
+.git/
+**/__pycache__/

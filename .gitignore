@@ -1,0 +1,5 @@
+models/
+out/
+villa/
+__pycache__/
+segment/
