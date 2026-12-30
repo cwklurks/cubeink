@@ -14,7 +14,7 @@ Scroll numbers are written here without the zeros in front. The open data writes
 |---|---|
 | [Reader V3](https://huggingface.co/domenicor046/reader-v3) | The labels of [reader-v2-labels](https://huggingface.co/datasets/domenicor046/reader-v2-labels): PHerc 139 (20 segments), PHerc 814 (8), PHerc 500P2 (18), PHerc 9B (14), PHerc 343P (6), PHerc 172 (4). Also the corpus of the team's model [ink_9um](https://huggingface.co/scrollprize/ink_9um): PHerc 139, PHerc 1667, PHerc 814 and Paris 4 (`train_config.json` in the Reader V3 repository names every segment). It starts from the same author's [Reader v2](https://huggingface.co/domenicor046/reader-v2) and [ink9um-dense](https://huggingface.co/domenicor046/ink9um-dense), trained on the same data |
 | [Argus V3](https://huggingface.co/ruiconte/argus-v3) | Fine-tuned on the same 70 segments, and on 2.4 µm renders of PHerc 139, PHerc 1667, PHerc 814 and Paris 4 |
-| Argus-v3-rot | No labels. Learns to copy Argus V3 on turned renders of PHerc 306B, PHerc 175A, PHerc 483B (two) and PHerc 846B. A render of PHerc 826 was held out to measure it and was not trained on |
+| Argus-v3-rot | No labels. Learns to copy Argus V3 on turned renders of PHerc 306B, PHerc 175A, PHerc 483B (two) and PHerc 846B. A render of PHerc 826 was held out to measure it and was not trained on. These renders are not public and their author gives no coordinates, so the scrolls are named here as the author states them. The released file itself records that it started from Argus V3, with five training renders and one held out |
 
 ## Ink model 2: Studio soft-loss (code MIT, weights CC BY-NC 4.0)
 
